@@ -1,0 +1,5 @@
+interface:
+  display_name: "Build"
+  short_description: "Build the next thing, thinnest working version first"
+policy:
+  allow_implicit_invocation: false

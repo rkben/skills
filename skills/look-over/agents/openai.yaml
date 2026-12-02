@@ -1,0 +1,5 @@
+interface:
+  display_name: "Look over"
+  short_description: "Review existing code into checked findings and fix phases"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup repo"
+  short_description: "Set a repo up for this workflow"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Design"
+  short_description: "Agree a design note for a feature too big for one go"
+policy:
+  allow_implicit_invocation: false
